@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "167997841246",
+    "project_id": "pampsubmimonitoringapp",
+    "storage_bucket": "pampsubmimonitoringapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:167997841246:android:c0db17bd4fa3cf209379cf",
+        "android_client_info": {
+          "package_name": "com.example.pampsu_bmi_monitoringapp_"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "167997841246-t7fo6v2dpugg2pklu6jmvdvi9f6lavh0.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDFcYnXP4l9cVpNHMfqwWJ0frkmL7m7rXk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "167997841246-jevjfv8svi8bcdhdbbhilqpor23t1deo.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "167997841246-q9rul6u748k2putrd0lg1n43117jhcrr.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.pampsuBmiMonitoringapp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
